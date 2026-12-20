@@ -15,8 +15,8 @@ I'm interested in exploring **Computer Science, Cybersecurity, Artificial Intell
 
 I'm using GitHub to document my learning journey, research, experiments and projects.
 
-- [Arduino UNO Q Lab](https://github.com/YOUR-USERNAME/arduino-uno-q-lab) — notes, research and experiments with Arduino UNO Q and embedded systems.
-- [Cybersecurity Learning](https://github.com/YOUR-USERNAME/cybersecurity-learning) — cybersecurity fundamentals, learning notes and authorised lab write-ups.
+- [Arduino UNO Q Lab](https://github.com/VrushankAS/arduino-uno-q-lab) — notes, research and experiments with Arduino UNO Q and embedded systems.
+- [Cybersecurity Learning](https://github.com/VrushankAS/cybersecurity-learning) — cybersecurity fundamentals, learning notes and authorised lab write-ups.
 
 ## 📚 How I approach learning
 
